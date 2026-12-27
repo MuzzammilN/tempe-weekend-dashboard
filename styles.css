@@ -1,7 +1,7 @@
 :root{
   --bg:#faf6ef; --card:#fff; --ink:#221a12; --muted:#6f6152;
-  --accent:#c4501b; --accent-soft:#fdeee3; --border:#e8dccb;
-  --hero1:#7a2d12; --hero2:#c4501b; --radius:14px;
+  --accent:#0e6b8a; --accent-soft:#e0f0f5; --border:#e8dccb;
+  --hero1:#0b3b4d; --hero2:#0e6b8a; --radius:14px;
 }
 *{box-sizing:border-box}
 body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.45}
