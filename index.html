@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tempe Weekend Dashboard</title>
+<meta name="description" content="Things happening in and around Tempe, Arizona this weekend — events, weather, and saved picks.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Tempe, Arizona</p>
+    <h1>Tempe Weekend Dashboard</h1>
+    <p class="sub" id="weekend-label">Loading weekend…</p>
+    <div class="weather" id="weather" aria-label="Weekend weather"></div>
+    <p class="weather-note" id="weather-note"></p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="filters" aria-label="Filters">
+    <div class="filter-row" id="day-filters" role="group" aria-label="Filter by day"></div>
+    <div class="filter-row">
+      <label class="select-label">Category
+        <select id="category-filter"><option value="">All categories</option></select>
+      </label>
+      <label class="toggle"><input type="checkbox" id="free-only"> Free only</label>
+      <label class="toggle"><input type="checkbox" id="tempe-only"> Tempe only</label>
+      <label class="toggle"><input type="checkbox" id="picks-only"> My picks (<span id="picks-count">0</span>)</label>
+    </div>
+  </section>
+
+  <p class="count" id="count"></p>
+  <div id="events"></div>
+  <p class="empty" id="empty" hidden>No events match those filters. Try clearing a filter.</p>
+
+  <footer>
+    <p>Events are curated weekly in <code>data.js</code>; prices show only where the source listing stated them. Weather via <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>, with a seeded fallback forecast. Always confirm details at the source link before you go.</p>
+  </footer>
+</main>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
